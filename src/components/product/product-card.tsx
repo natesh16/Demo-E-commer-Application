@@ -25,7 +25,7 @@ export function ProductCard({
   product: Product;
   layout?: "grid" | "list";
 }) {
-  const { currency, format } = useCurrency();
+  const { currency } = useCurrency();
   const [quickOpen, setQuickOpen] = useState(false);
   const saved = useWishlistStore((state) => state.ids.includes(product.id));
   const toggleWishlist = useWishlistStore((state) => state.toggle);
@@ -79,23 +79,32 @@ export function ProductCard({
     });
   }
 
-  const badges = (
-    <div className="absolute left-2.5 top-2.5 flex flex-col items-start gap-1.5">
-      {percent > 0 ? <Badge variant="danger">−{percent}%</Badge> : null}
-      {product.isNew ? <Badge variant="primary">New</Badge> : null}
-      {product.bestSeller ? <Badge variant="warning">Bestseller</Badge> : null}
-      {lowStock ? <Badge variant="outline">Only {product.stock} left</Badge> : null}
+  const primaryBadge = lowStock
+    ? { label: `Only ${product.stock} left`, variant: "outline" as const }
+    : percent > 0
+      ? { label: `−${percent}%`, variant: "default" as const }
+      : product.isNew
+        ? { label: "New", variant: "outline" as const }
+        : product.bestSeller
+          ? { label: "Bestseller", variant: "outline" as const }
+          : null;
+
+  const badges = primaryBadge ? (
+    <div className="pointer-events-none absolute left-3 top-3">
+      <Badge variant={primaryBadge.variant} className="bg-surface/90 text-foreground backdrop-blur-sm">
+        {primaryBadge.label}
+      </Badge>
     </div>
-  );
+  ) : null;
 
   const actions = (
-    <div className="absolute right-2.5 top-2.5 flex flex-col gap-1.5">
+    <div className="absolute right-3 top-3 flex flex-col gap-1.5">
       <button
         type="button"
         onClick={handleWishlist}
         aria-label={saved ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
         className={cn(
-          "flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/90 shadow-sm backdrop-blur transition hover:scale-105",
+          "flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/90 backdrop-blur-sm transition hover:border-foreground/30",
           saved ? "text-danger" : "text-muted-foreground hover:text-foreground"
         )}
       >
@@ -106,7 +115,7 @@ export function ProductCard({
         onClick={handleCompare}
         aria-label={compared ? `Remove ${product.name} from compare` : `Compare ${product.name}`}
         className={cn(
-          "flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/90 shadow-sm backdrop-blur transition hover:scale-105",
+          "flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/90 backdrop-blur-sm transition hover:border-foreground/30",
           compared ? "text-primary" : "text-muted-foreground hover:text-foreground"
         )}
       >
@@ -120,16 +129,16 @@ export function ProductCard({
       <>
         <article
           data-tour="product-card"
-          className="group relative flex gap-4 overflow-hidden rounded-2xl border border-border bg-surface p-3.5 transition hover:border-foreground/20 hover:shadow-soft"
+          className="group relative flex gap-4 overflow-hidden rounded-2xl border border-border bg-surface p-4 transition hover:border-foreground/25"
         >
           <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-xl bg-surface-2 sm:h-40 sm:w-40">
             <Link href={`/products/${product.slug}`} className="absolute inset-0">
-              <Image src={product.images[0]} alt={product.name} fill sizes="160px" className="object-cover transition duration-500 group-hover:scale-105" />
+              <Image src={product.images[0]} alt={product.name} fill sizes="160px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
             </Link>
             {badges}
           </div>
-          <div className="flex min-w-0 flex-1 flex-col py-1">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+          <div className="flex min-w-0 flex-1 flex-col py-0.5">
+            <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
               {brand?.name} · {category?.name}
             </p>
             <Link href={`/products/${product.slug}`} className="mt-1 line-clamp-2 text-base font-semibold hover:text-primary">
@@ -143,7 +152,7 @@ export function ProductCard({
                 <Button variant="outline" size="sm" onClick={() => setQuickOpen(true)}>
                   <Eye className="h-3.5 w-3.5" aria-hidden /> Quick view
                 </Button>
-                <Button size="sm" onClick={handleAdd} disabled={outOfStock}>
+                <Button size="sm" variant={outOfStock ? "secondary" : "accent"} onClick={handleAdd} disabled={outOfStock}>
                   <ShoppingBag className="h-3.5 w-3.5" aria-hidden /> {outOfStock ? "Sold out" : "Add"}
                 </Button>
               </div>
@@ -160,7 +169,7 @@ export function ProductCard({
     <>
       <article
         data-tour="product-card"
-        className="group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-surface transition duration-200 hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-soft"
+        className="group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-surface transition duration-200 hover:border-foreground/25"
       >
         <div className="relative aspect-[4/5] overflow-hidden bg-surface-2">
           <Link href={`/products/${product.slug}`} className="absolute inset-0" aria-label={product.name}>
@@ -169,45 +178,42 @@ export function ProductCard({
               alt={product.name}
               fill
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className="object-cover transition duration-500 group-hover:scale-105"
+              className="object-cover transition duration-500 group-hover:scale-[1.03]"
             />
           </Link>
           {badges}
           {actions}
           {outOfStock ? (
-            <div className="absolute inset-0 flex items-center justify-center bg-background/55 backdrop-blur-[1px]">
-              <span className="rounded-full bg-foreground px-3 py-1 text-[11px] font-semibold text-background">Out of stock</span>
+            <div className="absolute inset-0 flex items-center justify-center bg-background/60 backdrop-blur-[1px]">
+              <span className="rounded-full bg-foreground px-3 py-1 text-[11px] font-medium text-background">Out of stock</span>
             </div>
           ) : null}
-          <div className="absolute inset-x-3 bottom-3 translate-y-2 opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-            <Button variant="secondary" size="sm" className="w-full bg-surface/95 backdrop-blur" onClick={() => setQuickOpen(true)}>
+          <div className="absolute inset-x-3 bottom-3 translate-y-1.5 opacity-0 transition duration-200 group-hover:translate-y-0 group-hover:opacity-100">
+            <Button variant="secondary" size="sm" className="w-full bg-surface/95 backdrop-blur-sm" onClick={() => setQuickOpen(true)}>
               <Eye className="h-3.5 w-3.5" aria-hidden /> Quick view
             </Button>
           </div>
         </div>
 
-        <div className="flex flex-1 flex-col p-3.5">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+        <div className="flex flex-1 flex-col p-4">
+          <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
             {brand?.name} · {category?.name}
           </p>
-          <Link href={`/products/${product.slug}`} className="mt-1 line-clamp-2 min-h-10 text-sm font-semibold leading-5 hover:text-primary">
+          <Link href={`/products/${product.slug}`} className="mt-1 line-clamp-2 min-h-10 text-sm font-semibold leading-5 transition hover:text-primary">
             {product.name}
           </Link>
           <div className="mt-1.5"><Rating value={product.rating} count={product.reviewCount} size={12} /></div>
           <div className="mt-2"><PriceTag price={product.price} mrp={product.mrp} currency={currency} size="sm" /></div>
           <Button
             size="sm"
-            variant={outOfStock ? "secondary" : "primary"}
-            className="mt-3 w-full"
+            variant={outOfStock ? "secondary" : "accent"}
+            className="mt-3.5 w-full"
             onClick={handleAdd}
             disabled={outOfStock}
           >
             <ShoppingBag className="h-3.5 w-3.5" aria-hidden />
             {outOfStock ? "Out of stock" : "Add to bag"}
           </Button>
-          <p className="mt-1.5 text-center text-[10px] text-muted-foreground">
-            {format(product.price)} · free delivery over ₹499
-          </p>
         </div>
       </article>
       <QuickView product={product} open={quickOpen} onClose={() => setQuickOpen(false)} />

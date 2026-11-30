@@ -150,7 +150,7 @@ export function HomePage() {
               >
                 <Link
                   href={`/products?category=${category.slug}`}
-                  className="group relative flex h-44 flex-col justify-between overflow-hidden rounded-2xl border border-border bg-surface-2 p-4 transition duration-200 hover:-translate-y-0.5 hover:shadow-soft sm:h-48"
+                  className="group relative flex h-44 flex-col justify-between overflow-hidden rounded-2xl border border-border bg-surface p-4 transition duration-200 hover:border-foreground/25 sm:h-48"
                 >
                   <div className="flex items-center justify-between">
                     <span className="relative z-10 flex h-9 w-9 items-center justify-center rounded-xl border border-border bg-surface text-foreground">
@@ -257,13 +257,13 @@ function Hero({
 
   return (
     <section
-      className="relative overflow-hidden border-b border-border bg-surface-2"
+      className="relative overflow-hidden border-b border-border bg-background"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
       aria-label="Featured collections"
     >
-      <div className="container-page relative grid gap-10 py-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:py-20">
+      <div className="container-page relative grid gap-10 py-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:py-24">
         <div className="relative z-10">
           <motion.div
             key={`copy-${current.id}-${slide}`}
@@ -271,9 +271,9 @@ function Hero({
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
           >
-            <Badge variant="outline" className="mb-4 bg-surface text-muted-foreground">
+            <p className="mb-4 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
               {current.eyebrow}
-            </Badge>
+            </p>
             <h1 className="max-w-xl text-4xl font-semibold leading-[1.06] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
               {current.title}
             </h1>
@@ -282,7 +282,7 @@ function Hero({
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href={current.href}>
-                <Button size="lg">
+                <Button variant="accent" size="lg">
                   {current.cta} <ArrowRight className="h-4 w-4" aria-hidden />
                 </Button>
               </Link>
@@ -304,7 +304,7 @@ function Hero({
             initial={reducedMotion ? false : { opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.45 }}
-            className="relative overflow-hidden rounded-3xl border border-border bg-surface shadow-soft"
+            className="relative overflow-hidden rounded-2xl border border-border bg-surface"
           >
             {product ? (
               <Link href={`/products/${product.slug}`} className="block group">
@@ -320,7 +320,7 @@ function Hero({
                 </div>
                 <div className="flex items-center justify-between gap-3 border-t border-border bg-surface p-4 sm:px-5">
                   <div>
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">{current.eyebrow.split(" · ")[0]}</p>
+                    <p className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">{current.eyebrow.split(" · ")[0]}</p>
                     <p className="mt-0.5 text-sm font-semibold">{product.name}</p>
                     <Rating value={product.rating} count={product.reviewCount} size={12} />
                   </div>
@@ -399,7 +399,7 @@ function ProductRail({
         title={title}
         description={description}
         action={
-          <Link href={href} className="text-sm font-medium text-primary hover:underline">
+          <Link href={href} className="text-sm font-medium text-foreground underline-offset-4 hover:underline">
             View all →
           </Link>
         }
@@ -438,10 +438,10 @@ function PromoCard({ promo }: { promo: PromoCollection }) {
   return (
     <Link
       href={promo.href}
-      className="group grid items-center gap-4 overflow-hidden rounded-2xl border border-border bg-surface-2 p-6 transition hover:-translate-y-0.5 hover:shadow-soft sm:grid-cols-[1fr_160px]"
+      className="group grid items-center gap-4 overflow-hidden rounded-2xl border border-border bg-surface-2 p-6 transition hover:border-foreground/25 sm:grid-cols-[1fr_160px]"
     >
       <div>
-        <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">{promo.eyebrow}</p>
+        <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">{promo.eyebrow}</p>
         <h3 className="mt-2 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">{promo.title}</h3>
         <p className="mt-2 text-sm text-muted-foreground">{promo.copy}</p>
         <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-foreground">
@@ -484,7 +484,7 @@ function DealOfTheDay({ product }: { product: Product }) {
 
   return (
     <section className="container-page py-12">
-      <div className="overflow-hidden rounded-3xl border border-border bg-surface">
+      <div className="overflow-hidden rounded-2xl border border-border bg-surface">
         <div className="grid md:grid-cols-2">
           <div className="relative aspect-[4/3] bg-surface-2 md:aspect-auto">
             <Image
@@ -494,10 +494,10 @@ function DealOfTheDay({ product }: { product: Product }) {
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
             />
-            {percent > 0 ? <Badge variant="danger" className="absolute left-4 top-4">−{percent}% today</Badge> : null}
+            {percent > 0 ? <Badge variant="outline" className="absolute left-4 top-4 bg-surface/90 text-foreground backdrop-blur-sm">−{percent}% today</Badge> : null}
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-10">
-            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">
+            <p className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
               <Clock3 className="h-3.5 w-3.5" aria-hidden /> Deal of the day
             </p>
             <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">{product.name}</h2>
@@ -531,7 +531,7 @@ function DealOfTheDay({ product }: { product: Product }) {
                 ))}
               </div>
               <Link href={`/products/${product.slug}`} className="ml-auto">
-                <Button>
+                <Button variant="accent">
                   Claim deal <ArrowRight className="h-4 w-4" aria-hidden />
                 </Button>
               </Link>

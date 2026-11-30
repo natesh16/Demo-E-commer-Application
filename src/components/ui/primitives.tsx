@@ -94,7 +94,7 @@ export function Badge({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide",
+        "inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium tracking-wide",
         badgeVariants[variant],
         className
       )}
@@ -126,7 +126,7 @@ export function Label({
 }: React.LabelHTMLAttributes<HTMLLabelElement>) {
   return (
     <label
-      className={cn("mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted-foreground", className)}
+      className={cn("mb-1.5 block text-xs font-medium uppercase tracking-wider text-muted-foreground", className)}
       {...props}
     />
   );
@@ -552,9 +552,9 @@ export function SectionHeading({
     <div className={cn("mb-6 flex flex-wrap items-end justify-between gap-4", className)}>
       <div>
         {eyebrow ? (
-          <p className="mb-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-primary">{eyebrow}</p>
+          <p className="mb-1.5 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">{eyebrow}</p>
         ) : null}
-        <h2 className="text-xl font-semibold tracking-tight sm:text-2xl">{title}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight sm:text-[1.75rem]">{title}</h2>
         {description ? <p className="mt-1.5 max-w-xl text-sm text-muted-foreground">{description}</p> : null}
       </div>
       {action}

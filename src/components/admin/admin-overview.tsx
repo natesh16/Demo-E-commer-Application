@@ -111,7 +111,7 @@ export function AdminOverview() {
           <h2 className="mb-3 text-sm font-semibold">Orders &amp; revenue</h2>
           <BarSeries
             data={revenueSeries.map((point) => ({ label: point.label, orders: point.orders }))}
-            bars={[{ key: "orders", name: "Orders", color: "#db2777" }]}
+            bars={[{ key: "orders", name: "Orders", color: "#2563eb" }]}
             formatValue={formatNumber}
           />
         </section>

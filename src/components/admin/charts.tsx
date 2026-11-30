@@ -19,7 +19,7 @@ import {
 /** Theme-aware axis/tooltip styling shared by every admin chart. */
 const AXIS = { fontSize: 11, fill: "var(--muted-foreground)" } as const;
 const GRID = "var(--border)";
-const PALETTE = ["#6366f1", "#db2777", "#14b8a6", "#f59e0b", "#38bdf8", "#8b5cf6", "#ef4444", "#22c55e"];
+const PALETTE = ["#2563eb", "#64748b", "#0284c7", "#737373", "#16a34a", "#d97706", "#3b82f6", "#a3a3a3"];
 
 function toNum(value: unknown): number {
   const parsed = typeof value === "number" ? value : Number(value);
@@ -45,8 +45,8 @@ export function RevenueChart({
         <AreaChart data={data} margin={{ top: 8, right: 8, left: -12, bottom: 0 }}>
           <defs>
             <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#6366f1" stopOpacity={0.35} />
-              <stop offset="100%" stopColor="#6366f1" stopOpacity={0.02} />
+              <stop offset="0%" stopColor="#2563eb" stopOpacity={0.18} />
+              <stop offset="100%" stopColor="#2563eb" stopOpacity={0} />
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke={GRID} vertical={false} />
@@ -64,8 +64,8 @@ export function RevenueChart({
           <Area
             type="monotone"
             dataKey={valueKey}
-            stroke="#6366f1"
-            strokeWidth={2.5}
+            stroke="#2563eb"
+            strokeWidth={2}
             fill="url(#areaFill)"
             activeDot={{ r: 5 }}
           />
