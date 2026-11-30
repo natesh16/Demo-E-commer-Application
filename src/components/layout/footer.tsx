@@ -20,7 +20,6 @@ import { resetDemoData } from "@/lib/storage";
 import { useNewsletterStore } from "@/store/newsletter";
 import { useUiStore } from "@/store/ui";
 import { toast } from "@/store/toasts";
-import { CURRENCY_NOTE } from "@/lib/constants";
 
 const SHOP_LINKS = [
   { href: "/products", label: "All products" },
@@ -117,7 +116,17 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} EatWallet. Portfolio demo — not a real shop.</p>
-          <p className="max-w-md">{CURRENCY_NOTE} Prices shown in your selected display currency.</p>
+          <p className="max-w-md">
+            Designed and developed by{" "}
+            <a
+              href="https://natesh.online"
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium text-foreground underline-offset-4 hover:underline"
+            >
+              natesh.online
+            </a>
+          </p>
         </div>
 
         <div className="mt-5 flex flex-wrap items-center gap-2">

@@ -14,7 +14,7 @@ import { uid } from "@/lib/utils";
 
 export const DEFAULT_ANNOUNCEMENT: AnnouncementConfig = {
   enabled: true,
-  leftText: "Free delivery over ₹499 · 7-day easy returns",
+  leftText: "New arrivals & everyday essentials",
   centerText: "100% browser store — no external payments",
   rightText: "Use code WELCOME10 for 10% off",
   href: "/coupons",

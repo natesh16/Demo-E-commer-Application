@@ -11,11 +11,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock3,
-  RotateCcw,
-  ShieldCheck,
-  Sparkles,
   Star,
-  Truck,
 } from "lucide-react";
 import { ProductCard } from "@/components/product/product-card";
 import { CategoryIcon } from "@/components/category-icon";
@@ -102,27 +98,6 @@ export function HomePage() {
           reducedMotion={reducedMotion}
         />
       ) : null}
-
-      <section className="border-y border-border bg-surface">
-        <div className="container-page grid grid-cols-2 gap-4 py-6 sm:grid-cols-4">
-          {[
-            { icon: Truck, title: "Free delivery", copy: "On orders over ₹499" },
-            { icon: RotateCcw, title: "7-day returns", copy: "No-questions exchange" },
-            { icon: ShieldCheck, title: "Verified stock", copy: "Live variant inventory" },
-            { icon: Sparkles, title: "Saved locally", copy: "Persists across reloads" },
-          ].map((item) => (
-            <div key={item.title} className="flex items-center gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-border bg-surface-2 text-foreground">
-                <item.icon className="h-4 w-4" aria-hidden />
-              </span>
-              <div>
-                <p className="text-xs font-semibold">{item.title}</p>
-                <p className="text-[11px] text-muted-foreground">{item.copy}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section className="container-page py-14">
         <SectionHeading
@@ -292,8 +267,6 @@ function Hero({
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted-foreground">
               <span className="flex items-center gap-1.5"><Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" aria-hidden /> 4.8 average rating</span>
-              <span className="flex items-center gap-1.5"><Truck className="h-3.5 w-3.5" aria-hidden /> Free delivery over ₹499</span>
-              <span className="flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5" aria-hidden /> 7-day returns</span>
             </div>
           </motion.div>
         </div>
