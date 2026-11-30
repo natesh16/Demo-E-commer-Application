@@ -83,11 +83,7 @@ export function ProductCard({
     ? { label: `Only ${product.stock} left`, variant: "outline" as const }
     : percent > 0
       ? { label: `−${percent}%`, variant: "default" as const }
-      : product.isNew
-        ? { label: "New", variant: "outline" as const }
-        : product.bestSeller
-          ? { label: "Bestseller", variant: "outline" as const }
-          : null;
+      : null;
 
   const badges = primaryBadge ? (
     <div className="pointer-events-none absolute left-3 top-3">
@@ -195,19 +191,15 @@ export function ProductCard({
           </div>
         </div>
 
-        <div className="flex flex-1 flex-col p-4">
-          <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
-            {brand?.name} · {category?.name}
-          </p>
-          <Link href={`/products/${product.slug}`} className="mt-1 line-clamp-2 min-h-10 text-sm font-semibold leading-5 transition hover:text-primary">
+        <div className="flex flex-1 flex-col p-3.5">
+          <Link href={`/products/${product.slug}`} className="line-clamp-1 text-sm font-medium leading-5 transition hover:text-primary">
             {product.name}
           </Link>
-          <div className="mt-1.5"><Rating value={product.rating} count={product.reviewCount} size={12} /></div>
-          <div className="mt-2"><PriceTag price={product.price} mrp={product.mrp} currency={currency} size="sm" /></div>
+          <div className="mt-1.5"><PriceTag price={product.price} mrp={product.mrp} currency={currency} size="sm" /></div>
           <Button
             size="sm"
             variant={outOfStock ? "secondary" : "accent"}
-            className="mt-3.5 w-full"
+            className="mt-3 w-full"
             onClick={handleAdd}
             disabled={outOfStock}
           >
