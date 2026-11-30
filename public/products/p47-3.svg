@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Zephyr Aviator Sunglasses">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(267 0.5 0.5)">
+      <stop offset="0" stop-color="#212937" />
+      <stop offset="0.55" stop-color="#5b687b" />
+      <stop offset="1" stop-color="#7b889a" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#b2bdcc" stop-opacity="0.34" />
+      <stop offset="1" stop-color="#b2bdcc" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <circle cx="647" cy="689" r="110" fill="#b2bdcc" opacity="0.17" /><circle cx="572" cy="162" r="202" fill="#94a3b8" opacity="0.13" /><circle cx="522" cy="775" r="235" fill="#94a3b8" opacity="0.16" />
+  <rect width="800" height="1000" fill="url(#halo)" />
+
+  <g opacity="0.22" stroke="#ffffff" stroke-width="1">
+    <path d="M0 170H800" /><path d="M0 280H800" /><path d="M0 390H800" /><path d="M0 500H800" /><path d="M0 610H800" /><path d="M0 720H800" /><path d="M0 830H800" />
+  </g>
+
+  <circle cx="400" cy="470" r="234" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5" /><circle cx="400" cy="470" r="296" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5" /><circle cx="400" cy="470" r="358" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5" />
+
+  <g transform="translate(382 460) rotate(12) scale(1.5) translate(-120 -120)"
+     fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M88 40 46 62l16 44 26-10v112h64V96l26 10 16-44-42-22" />
+    <path d="M88 40a32 32 0 0 0 64 0" opacity=".6" />
+  
+  </g>
+
+  <g fill="none" stroke="#b2bdcc" stroke-opacity="0.5" stroke-width="1.5">
+    <circle cx="382" cy="460" r="194" />
+    <path d="M192 460h-46M572 460h46" />
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#ffffff">
+    <text x="64" y="86" font-size="15" letter-spacing="6" opacity="0.62">SHOPVERSE</text>
+    <text x="736" y="86" font-size="15" letter-spacing="3" text-anchor="end" opacity="0.5">47 / 60</text>
+
+    <text x="64" y="862" font-size="15" letter-spacing="4" opacity="0.6">ZEPHYR · FASHION</text>
+    <text x="64" y="912" font-size="38" font-weight="600" letter-spacing="-0.5">Zephyr Aviator Sunglasses</text>
+    <text x="64" y="948" font-size="15" letter-spacing="2" opacity="0.5">VIEW 03 · P47</text>
+
+    <rect x="64" y="970" width="120" height="4" rx="2" fill="#b2bdcc" opacity="0.85" />
+  </g>
+</svg>

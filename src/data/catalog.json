@@ -1,0 +1,1048 @@
+{
+  "seedDate": "2026-10-01T00:00:00.000Z",
+  "categories": [
+    {
+      "id": "audio",
+      "name": "Audio",
+      "slug": "audio",
+      "icon": "Headphones",
+      "description": "Headphones, earbuds and speakers tuned for everyday listening.",
+      "palette": [
+        "#4f46e5",
+        "#8b5cf6"
+      ],
+      "fallbackImage": "/products/fallback-audio-1.jpg"
+    },
+    {
+      "id": "wearables",
+      "name": "Wearables",
+      "slug": "wearables",
+      "icon": "Watch",
+      "description": "Smartwatches and trackers that keep pace with you.",
+      "palette": [
+        "#0f766e",
+        "#14b8a6"
+      ],
+      "fallbackImage": "/products/fallback-wearables-1.jpg"
+    },
+    {
+      "id": "computers",
+      "name": "Computers",
+      "slug": "computers",
+      "icon": "Laptop",
+      "description": "Laptops, monitors and desk gear built for focus.",
+      "palette": [
+        "#1d4ed8",
+        "#38bdf8"
+      ],
+      "fallbackImage": "/products/fallback-computers-1.jpg"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile",
+      "slug": "mobile",
+      "icon": "Smartphone",
+      "description": "Phones and accessories for life on the move.",
+      "palette": [
+        "#be185d",
+        "#f472b6"
+      ],
+      "fallbackImage": "/products/fallback-mobile-1.webp"
+    },
+    {
+      "id": "home",
+      "name": "Home & Kitchen",
+      "slug": "home",
+      "icon": "CookingPot",
+      "description": "Considered tools for a calmer home and better meals.",
+      "palette": [
+        "#b45309",
+        "#f59e0b"
+      ],
+      "fallbackImage": "/products/fallback-home-1.webp"
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "slug": "fashion",
+      "icon": "Shirt",
+      "description": "Everyday essentials with an elevated point of view.",
+      "palette": [
+        "#334155",
+        "#94a3b8"
+      ],
+      "fallbackImage": "/products/fallback-fashion-1.jpg"
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "slug": "beauty",
+      "icon": "Sparkles",
+      "description": "Skin, hair and fragrance rituals worth repeating.",
+      "palette": [
+        "#9d174d",
+        "#fb7185"
+      ],
+      "fallbackImage": "/products/fallback-beauty-1.webp"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "slug": "gaming",
+      "icon": "Gamepad2",
+      "description": "Consoles and gear for longer, better sessions.",
+      "palette": [
+        "#5b21b6",
+        "#22d3ee"
+      ],
+      "fallbackImage": "/products/fallback-gaming-1.jpg"
+    }
+  ],
+  "brands": [
+    {
+      "id": "nova",
+      "name": "Nova",
+      "slug": "nova",
+      "tagline": "Everyday technology, quietly brilliant."
+    },
+    {
+      "id": "aether",
+      "name": "Aether",
+      "slug": "aether",
+      "tagline": "Sound and shelter for the modern nomad."
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen",
+      "slug": "lumen",
+      "tagline": "Light, clarity and honest design."
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "slug": "pulse",
+      "tagline": "Built to move with you."
+    },
+    {
+      "id": "vertex",
+      "name": "Vertex",
+      "slug": "vertex",
+      "tagline": "Performance without the noise."
+    },
+    {
+      "id": "kanso",
+      "name": "Kanso",
+      "slug": "kanso",
+      "tagline": "Less, but better."
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "slug": "terra",
+      "tagline": "Rooted in materials that last."
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "slug": "orbit",
+      "tagline": "Accessories for a connected day."
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "slug": "ember",
+      "tagline": "Warmth, captured in objects."
+    },
+    {
+      "id": "rift",
+      "name": "Rift",
+      "slug": "rift",
+      "tagline": "Play without compromise."
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "slug": "zephyr",
+      "tagline": "Lightness you can feel."
+    },
+    {
+      "id": "solace",
+      "name": "Solace",
+      "slug": "solace",
+      "tagline": "Comfort as a daily practice."
+    }
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "name": "Aurora ANC Wireless Earbuds",
+      "category": "audio",
+      "brand": "nova",
+      "price": 4499,
+      "mrp": 6999,
+      "tags": [
+        "ANC",
+        "Bluetooth 5.3",
+        "30h battery"
+      ],
+      "blurb": "Adaptive noise cancelling earbuds with a pocketable charging case.",
+      "image": "/products/p01-1.jpg"
+    },
+    {
+      "id": "p02",
+      "name": "Studio One Over-Ear Headphones",
+      "category": "audio",
+      "brand": "aether",
+      "price": 8999,
+      "mrp": 12999,
+      "tags": [
+        "Hi-Res",
+        "Memory foam",
+        "50h battery"
+      ],
+      "blurb": "Balanced, spacious sound with plush memory-foam cups.",
+      "image": "/products/p02-1.jpg"
+    },
+    {
+      "id": "p03",
+      "name": "Boom 360 Portable Speaker",
+      "category": "audio",
+      "brand": "pulse",
+      "price": 2999,
+      "mrp": 4499,
+      "tags": [
+        "IPX7",
+        "360 sound",
+        "18h battery"
+      ],
+      "blurb": "A rugged speaker that fills a room from every angle.",
+      "image": "/products/p03-1.jpg"
+    },
+    {
+      "id": "p04",
+      "name": "Cinema 5.1 Soundbar",
+      "category": "audio",
+      "brand": "lumen",
+      "price": 12999,
+      "mrp": 18999,
+      "tags": [
+        "Dolby Audio",
+        "Wireless sub",
+        "HDMI eARC"
+      ],
+      "blurb": "Room-filling home cinema with a wireless subwoofer.",
+      "image": "/products/p04-1.jpg"
+    },
+    {
+      "id": "p05",
+      "name": "Air Lite Earbuds",
+      "category": "audio",
+      "brand": "nova",
+      "price": 1999,
+      "mrp": 2999,
+      "tags": [
+        "Lightweight",
+        "Touch controls"
+      ],
+      "blurb": "Featherweight earbuds for calls, commutes and workouts.",
+      "image": "/products/p05-1.jpg"
+    },
+    {
+      "id": "p06",
+      "name": "Bassline Wired Earphones",
+      "category": "audio",
+      "brand": "vertex",
+      "price": 799,
+      "mrp": 1299,
+      "tags": [
+        "In-ear",
+        "Braided cable",
+        "Mic"
+      ],
+      "blurb": "Punchy, reliable wired earphones with an inline mic.",
+      "image": "/products/p06-1.jpg"
+    },
+    {
+      "id": "p07",
+      "name": "Orbit Mini Bluetooth Speaker",
+      "category": "audio",
+      "brand": "orbit",
+      "price": 1499,
+      "mrp": 2299,
+      "tags": [
+        "Pocket size",
+        "12h battery"
+      ],
+      "blurb": "A tiny speaker with surprising low-end and a carabiner clip.",
+      "image": "/products/p07-1.jpg"
+    },
+    {
+      "id": "p08",
+      "name": "Hush Pro Noise Cancelling Headphones",
+      "category": "audio",
+      "brand": "aether",
+      "price": 14999,
+      "mrp": 21999,
+      "tags": [
+        "Hybrid ANC",
+        "LDAC",
+        "40h battery"
+      ],
+      "blurb": "Flagship silence for open-plan offices and long flights.",
+      "image": "/products/p08-1.jpg"
+    },
+    {
+      "id": "p09",
+      "name": "Pulse Watch 2",
+      "category": "wearables",
+      "brand": "pulse",
+      "price": 6999,
+      "mrp": 9999,
+      "tags": [
+        "AMOLED",
+        "SpO2",
+        "7-day battery"
+      ],
+      "blurb": "A bright AMOLED smartwatch with week-long battery life.",
+      "image": "/products/p09-1.jpg"
+    },
+    {
+      "id": "p10",
+      "name": "Fit Band Active",
+      "category": "wearables",
+      "brand": "pulse",
+      "price": 2499,
+      "mrp": 3999,
+      "tags": [
+        "Sleep tracking",
+        "14-day battery"
+      ],
+      "blurb": "A slim fitness band that quietly tracks the basics.",
+      "image": "/products/p10-1.jpg"
+    },
+    {
+      "id": "p11",
+      "name": "Vertex Chrono Smartwatch",
+      "category": "wearables",
+      "brand": "vertex",
+      "price": 11999,
+      "mrp": 15999,
+      "tags": [
+        "GPS",
+        "Stainless steel",
+        "NFC"
+      ],
+      "blurb": "A chronograph-inspired smartwatch with dual-band GPS.",
+      "image": "/products/p11-1.jpg"
+    },
+    {
+      "id": "p12",
+      "name": "Kanso Minimal Watch",
+      "category": "wearables",
+      "brand": "kanso",
+      "price": 5499,
+      "mrp": 7499,
+      "tags": [
+        "Sapphire glass",
+        "Leather strap"
+      ],
+      "blurb": "A pared-back analogue watch with a sapphire crystal.",
+      "image": "/products/p12-1.jpg"
+    },
+    {
+      "id": "p13",
+      "name": "Ember Sport GPS Watch",
+      "category": "wearables",
+      "brand": "ember",
+      "price": 15999,
+      "mrp": 19999,
+      "tags": [
+        "Multi-band GPS",
+        "Titanium"
+      ],
+      "blurb": "A titanium training watch built for trails and open water.",
+      "image": "/products/p13-1.webp"
+    },
+    {
+      "id": "p14",
+      "name": "Orbit Ring Tracker",
+      "category": "wearables",
+      "brand": "orbit",
+      "price": 8999,
+      "mrp": 11999,
+      "tags": [
+        "Sleep",
+        "Recovery",
+        "5-day battery"
+      ],
+      "blurb": "A discreet ring that tracks sleep, readiness and recovery.",
+      "image": "/products/p14-1.jpg"
+    },
+    {
+      "id": "p15",
+      "name": "Pulse Watch Lite",
+      "category": "wearables",
+      "brand": "pulse",
+      "price": 3499,
+      "mrp": 4999,
+      "tags": [
+        "Heart rate",
+        "IP68"
+      ],
+      "blurb": "The essentials of a smartwatch at an easy price.",
+      "image": "/products/p15-1.webp"
+    },
+    {
+      "id": "p16",
+      "name": "Solace Sleep Band",
+      "category": "wearables",
+      "brand": "solace",
+      "price": 2999,
+      "mrp": 4499,
+      "tags": [
+        "Sleep staging",
+        "Silent alarm"
+      ],
+      "blurb": "A soft sleep band with a silent wake-up alarm.",
+      "image": "/products/p16-1.jpg"
+    },
+    {
+      "id": "p17",
+      "name": "Vertex Book 14 Laptop",
+      "category": "computers",
+      "brand": "vertex",
+      "price": 64999,
+      "mrp": 79999,
+      "tags": [
+        "16GB RAM",
+        "512GB SSD",
+        "14-inch 2.8K"
+      ],
+      "blurb": "A light, quiet ultrabook with an excellent 2.8K display.",
+      "image": "/products/p17-1.jpg"
+    },
+    {
+      "id": "p18",
+      "name": "Aether Mechanical Keyboard",
+      "category": "computers",
+      "brand": "aether",
+      "price": 4999,
+      "mrp": 6999,
+      "tags": [
+        "Hot-swap",
+        "75%",
+        "Wireless"
+      ],
+      "blurb": "A compact hot-swappable keyboard with a satisfying thock.",
+      "image": "/products/p18-1.webp"
+    },
+    {
+      "id": "p19",
+      "name": "Lumen 27-inch 4K Monitor",
+      "category": "computers",
+      "brand": "lumen",
+      "price": 24999,
+      "mrp": 32999,
+      "tags": [
+        "4K IPS",
+        "USB-C 90W",
+        "Height adjust"
+      ],
+      "blurb": "A colour-accurate 4K panel with single-cable USB-C.",
+      "image": "/products/p19-1.jpg"
+    },
+    {
+      "id": "p20",
+      "name": "Orbit Ergonomic Mouse",
+      "category": "computers",
+      "brand": "orbit",
+      "price": 1999,
+      "mrp": 2999,
+      "tags": [
+        "Vertical",
+        "Silent clicks"
+      ],
+      "blurb": "A vertical mouse that keeps your wrist in a natural line.",
+      "image": "/products/p20-1.webp"
+    },
+    {
+      "id": "p21",
+      "name": "Nova Dock USB-C Hub",
+      "category": "computers",
+      "brand": "nova",
+      "price": 3499,
+      "mrp": 4999,
+      "tags": [
+        "7-in-1",
+        "4K HDMI",
+        "100W PD"
+      ],
+      "blurb": "Seven ports in an aluminium body that fits a jacket pocket.",
+      "image": "/products/p21-1.jpg"
+    },
+    {
+      "id": "p22",
+      "name": "Vertex Book Air 13",
+      "category": "computers",
+      "brand": "vertex",
+      "price": 89999,
+      "mrp": 104999,
+      "tags": [
+        "Fanless",
+        "18h battery",
+        "1.1kg"
+      ],
+      "blurb": "A fanless 1.1kg laptop that lasts a full working day.",
+      "image": "/products/p22-1.jpg"
+    },
+    {
+      "id": "p23",
+      "name": "Pulse Studio Webcam",
+      "category": "computers",
+      "brand": "pulse",
+      "price": 5499,
+      "mrp": 7499,
+      "tags": [
+        "1080p60",
+        "Auto framing"
+      ],
+      "blurb": "Sharp 1080p60 video with auto-framing for calls.",
+      "image": "/products/p23-1.webp"
+    },
+    {
+      "id": "p24",
+      "name": "Terra Laptop Stand",
+      "category": "computers",
+      "brand": "terra",
+      "price": 1799,
+      "mrp": 2499,
+      "tags": [
+        "Aluminium",
+        "Foldable"
+      ],
+      "blurb": "A foldable aluminium stand that raises your screen to eye level.",
+      "image": "/products/p24-1.jpg"
+    },
+    {
+      "id": "p25",
+      "name": "Nova X5 5G Smartphone",
+      "category": "mobile",
+      "brand": "nova",
+      "price": 24999,
+      "mrp": 29999,
+      "tags": [
+        "5G",
+        "120Hz",
+        "5000mAh"
+      ],
+      "blurb": "A balanced 5G phone with a smooth 120Hz display.",
+      "image": "/products/p25-1.webp"
+    },
+    {
+      "id": "p26",
+      "name": "Lumen 65W GaN Charger",
+      "category": "mobile",
+      "brand": "lumen",
+      "price": 1999,
+      "mrp": 2999,
+      "tags": [
+        "65W",
+        "GaN",
+        "Dual port"
+      ],
+      "blurb": "A palm-sized charger that powers a laptop and phone together.",
+      "image": "/products/p26-1.jpg"
+    },
+    {
+      "id": "p27",
+      "name": "Aether MagSafe Power Bank",
+      "category": "mobile",
+      "brand": "aether",
+      "price": 2999,
+      "mrp": 3999,
+      "tags": [
+        "10000mAh",
+        "Magnetic",
+        "20W"
+      ],
+      "blurb": "A magnetic power bank that snaps on and disappears in a pocket.",
+      "image": "/products/p27-1.webp"
+    },
+    {
+      "id": "p28",
+      "name": "Kanso Leather Phone Case",
+      "category": "mobile",
+      "brand": "kanso",
+      "price": 999,
+      "mrp": 1499,
+      "tags": [
+        "Full-grain leather",
+        "MagSafe"
+      ],
+      "blurb": "Full-grain leather that ages beautifully with daily use.",
+      "image": "/products/p28-1.webp"
+    },
+    {
+      "id": "p29",
+      "name": "Pulse Clear Case",
+      "category": "mobile",
+      "brand": "pulse",
+      "price": 499,
+      "mrp": 799,
+      "tags": [
+        "Anti-yellow",
+        "Slim"
+      ],
+      "blurb": "A slim, anti-yellowing case that shows off your phone.",
+      "image": "/products/p29-1.jpg"
+    },
+    {
+      "id": "p30",
+      "name": "Nova X5 Pro 5G",
+      "category": "mobile",
+      "brand": "nova",
+      "price": 39999,
+      "mrp": 46999,
+      "tags": [
+        "Periscope camera",
+        "120W charge",
+        "IP68"
+      ],
+      "blurb": "A camera-first flagship with a 3x periscope lens.",
+      "image": "/products/p30-1.webp"
+    },
+    {
+      "id": "p31",
+      "name": "Orbit Braided USB-C Cable",
+      "category": "mobile",
+      "brand": "orbit",
+      "price": 399,
+      "mrp": 699,
+      "tags": [
+        "2m",
+        "100W",
+        "Braided"
+      ],
+      "blurb": "A 2-metre braided cable rated for 100W charging.",
+      "image": "/products/p31-1.webp"
+    },
+    {
+      "id": "p32",
+      "name": "Ember Wireless Charging Pad",
+      "category": "mobile",
+      "brand": "ember",
+      "price": 1499,
+      "mrp": 2299,
+      "tags": [
+        "15W",
+        "Qi2",
+        "Fabric top"
+      ],
+      "blurb": "A fabric-topped Qi2 pad that blends into a bedside table.",
+      "image": "/products/p32-1.jpg"
+    },
+    {
+      "id": "p33",
+      "name": "Terra Air Fryer 5L",
+      "category": "home",
+      "brand": "terra",
+      "price": 6499,
+      "mrp": 8999,
+      "tags": [
+        "5L",
+        "Digital",
+        "8 presets"
+      ],
+      "blurb": "A family-size air fryer with eight one-touch presets.",
+      "image": "/products/p33-1.jpg"
+    },
+    {
+      "id": "p34",
+      "name": "Ember Pour-Over Coffee Maker",
+      "category": "home",
+      "brand": "ember",
+      "price": 3499,
+      "mrp": 4999,
+      "tags": [
+        "Temperature control",
+        "Glass carafe"
+      ],
+      "blurb": "A precise pour-over brewer for slow, bright mornings.",
+      "image": "/products/p34-1.webp"
+    },
+    {
+      "id": "p35",
+      "name": "Kanso Cast Iron Skillet",
+      "category": "home",
+      "brand": "kanso",
+      "price": 2299,
+      "mrp": 3299,
+      "tags": [
+        "Pre-seasoned",
+        "10-inch"
+      ],
+      "blurb": "A pre-seasoned skillet that gets better with every meal.",
+      "image": "/products/p35-1.webp"
+    },
+    {
+      "id": "p36",
+      "name": "Solace Ceramic Dinner Set",
+      "category": "home",
+      "brand": "solace",
+      "price": 3999,
+      "mrp": 5999,
+      "tags": [
+        "16 pieces",
+        "Dishwasher safe"
+      ],
+      "blurb": "A 16-piece stoneware set in a soft matte glaze.",
+      "image": "/products/p36-1.jpg"
+    },
+    {
+      "id": "p37",
+      "name": "Terra Smart Blender",
+      "category": "home",
+      "brand": "terra",
+      "price": 5499,
+      "mrp": 7499,
+      "tags": [
+        "1200W",
+        "Vacuum",
+        "Self-clean"
+      ],
+      "blurb": "A vacuum blender that keeps smoothies vivid for longer.",
+      "image": "/products/p37-1.jpg"
+    },
+    {
+      "id": "p38",
+      "name": "Ember Electric Kettle",
+      "category": "home",
+      "brand": "ember",
+      "price": 1799,
+      "mrp": 2499,
+      "tags": [
+        "1.7L",
+        "Variable temp"
+      ],
+      "blurb": "A variable-temperature kettle with a quiet boil.",
+      "image": "/products/p38-1.webp"
+    },
+    {
+      "id": "p39",
+      "name": "Kanso Bamboo Cutting Board",
+      "category": "home",
+      "brand": "kanso",
+      "price": 899,
+      "mrp": 1299,
+      "tags": [
+        "Bamboo",
+        "Juice groove"
+      ],
+      "blurb": "A dense bamboo board with a juice groove and hanging hole.",
+      "image": "/products/p39-1.webp"
+    },
+    {
+      "id": "p40",
+      "name": "Solace Linen Bedding Set",
+      "category": "home",
+      "brand": "solace",
+      "price": 4999,
+      "mrp": 6999,
+      "tags": [
+        "Stonewashed linen",
+        "Queen"
+      ],
+      "blurb": "Stonewashed linen bedding that gets softer every wash.",
+      "image": "/products/p40-1.jpg"
+    },
+    {
+      "id": "p41",
+      "name": "Terra Trail Running Shoes",
+      "category": "fashion",
+      "brand": "terra",
+      "price": 4499,
+      "mrp": 6499,
+      "tags": [
+        "Grippy",
+        "Rock plate",
+        "Breathable"
+      ],
+      "blurb": "Trail shoes with a rock plate and confident grip.",
+      "image": "/products/p41-1.jpg"
+    },
+    {
+      "id": "p42",
+      "name": "Kanso Everyday Sneakers",
+      "category": "fashion",
+      "brand": "kanso",
+      "price": 3499,
+      "mrp": 4999,
+      "tags": [
+        "Leather",
+        "Cushioned"
+      ],
+      "blurb": "Clean leather sneakers that go with everything.",
+      "image": "/products/p42-1.jpg"
+    },
+    {
+      "id": "p43",
+      "name": "Solace Oversized Hoodie",
+      "category": "fashion",
+      "brand": "solace",
+      "price": 2499,
+      "mrp": 3999,
+      "tags": [
+        "Heavyweight",
+        "Organic cotton"
+      ],
+      "blurb": "A heavyweight organic-cotton hoodie with a relaxed cut.",
+      "image": "/products/p43-1.webp"
+    },
+    {
+      "id": "p44",
+      "name": "Aether Packable Rain Jacket",
+      "category": "fashion",
+      "brand": "aether",
+      "price": 5499,
+      "mrp": 7999,
+      "tags": [
+        "Waterproof",
+        "Packable",
+        "Sealed seams"
+      ],
+      "blurb": "A waterproof shell that folds into its own pocket.",
+      "image": "/products/p44-1.jpg"
+    },
+    {
+      "id": "p45",
+      "name": "Orbit Commuter Backpack",
+      "category": "fashion",
+      "brand": "orbit",
+      "price": 2999,
+      "mrp": 4499,
+      "tags": [
+        "22L",
+        "Laptop sleeve",
+        "Water resistant"
+      ],
+      "blurb": "A 22L commuter pack with a padded 16-inch sleeve.",
+      "image": "/products/p45-1.jpg"
+    },
+    {
+      "id": "p46",
+      "name": "Kanso Classic Denim Jacket",
+      "category": "fashion",
+      "brand": "kanso",
+      "price": 3999,
+      "mrp": 5999,
+      "tags": [
+        "Rigid denim",
+        "Unisex"
+      ],
+      "blurb": "A rigid selvedge-style jacket that breaks in beautifully.",
+      "image": "/products/p46-1.jpg"
+    },
+    {
+      "id": "p47",
+      "name": "Zephyr Aviator Sunglasses",
+      "category": "fashion",
+      "brand": "zephyr",
+      "price": 1999,
+      "mrp": 2999,
+      "tags": [
+        "Polarised",
+        "UV400",
+        "Metal frame"
+      ],
+      "blurb": "Polarised aviators with a light metal frame.",
+      "image": "/products/p47-1.webp"
+    },
+    {
+      "id": "p48",
+      "name": "Terra Merino Crew Socks",
+      "category": "fashion",
+      "brand": "terra",
+      "price": 599,
+      "mrp": 899,
+      "tags": [
+        "Merino",
+        "3-pack"
+      ],
+      "blurb": "Three pairs of breathable merino crew socks.",
+      "image": "/products/p48-1.webp"
+    },
+    {
+      "id": "p49",
+      "name": "Solace Vitamin C Serum",
+      "category": "beauty",
+      "brand": "solace",
+      "price": 1299,
+      "mrp": 1799,
+      "tags": [
+        "15% vitamin C",
+        "Fragrance free"
+      ],
+      "blurb": "A stabilised 15% vitamin C serum for daily brightening.",
+      "image": "/products/p49-1.webp"
+    },
+    {
+      "id": "p50",
+      "name": "Lumen Hydrating Moisturiser",
+      "category": "beauty",
+      "brand": "lumen",
+      "price": 999,
+      "mrp": 1499,
+      "tags": [
+        "Ceramides",
+        "Hyaluronic acid"
+      ],
+      "blurb": "A ceramide moisturiser that layers well under makeup.",
+      "image": "/products/p50-1.jpg"
+    },
+    {
+      "id": "p51",
+      "name": "Ember Oud Eau de Parfum",
+      "category": "beauty",
+      "brand": "ember",
+      "price": 3499,
+      "mrp": 4999,
+      "tags": [
+        "Oud",
+        "Amber",
+        "50ml"
+      ],
+      "blurb": "A warm oud and amber fragrance with a soft dry-down.",
+      "image": "/products/p51-1.webp"
+    },
+    {
+      "id": "p52",
+      "name": "Zephyr Rose Body Mist",
+      "category": "beauty",
+      "brand": "zephyr",
+      "price": 799,
+      "mrp": 1199,
+      "tags": [
+        "Rose",
+        "Light",
+        "200ml"
+      ],
+      "blurb": "A light rose mist for a quick afternoon reset.",
+      "image": "/products/p52-1.webp"
+    },
+    {
+      "id": "p53",
+      "name": "Lumen SPF 50 Sunscreen",
+      "category": "beauty",
+      "brand": "lumen",
+      "price": 899,
+      "mrp": 1299,
+      "tags": [
+        "SPF 50",
+        "No white cast"
+      ],
+      "blurb": "A weightless SPF 50 gel with no white cast.",
+      "image": "/products/p53-1.jpg"
+    },
+    {
+      "id": "p54",
+      "name": "Ember Argan Hair Oil",
+      "category": "beauty",
+      "brand": "ember",
+      "price": 749,
+      "mrp": 1099,
+      "tags": [
+        "Argan",
+        "Cold pressed"
+      ],
+      "blurb": "Cold-pressed argan oil for soft, calm ends.",
+      "image": "/products/p54-1.webp"
+    },
+    {
+      "id": "p55",
+      "name": "Rift Console X",
+      "category": "gaming",
+      "brand": "rift",
+      "price": 44999,
+      "mrp": 49999,
+      "tags": [
+        "4K 120Hz",
+        "1TB SSD",
+        "Ray tracing"
+      ],
+      "blurb": "A 4K-capable console with a fast 1TB SSD.",
+      "image": "/products/p55-1.jpg"
+    },
+    {
+      "id": "p56",
+      "name": "Rift Pro Controller",
+      "category": "gaming",
+      "brand": "rift",
+      "price": 5999,
+      "mrp": 7999,
+      "tags": [
+        "Hall-effect sticks",
+        "Back paddles"
+      ],
+      "blurb": "Hall-effect sticks and back paddles for precise play.",
+      "image": "/products/p56-1.webp"
+    },
+    {
+      "id": "p57",
+      "name": "Pulse Gaming Headset",
+      "category": "gaming",
+      "brand": "pulse",
+      "price": 4499,
+      "mrp": 6499,
+      "tags": [
+        "7.1 surround",
+        "Detachable mic"
+      ],
+      "blurb": "A comfortable surround headset with a clear detachable mic.",
+      "image": "/products/p57-1.jpg"
+    },
+    {
+      "id": "p58",
+      "name": "Rift RGB Gaming Mouse",
+      "category": "gaming",
+      "brand": "rift",
+      "price": 2999,
+      "mrp": 4499,
+      "tags": [
+        "26K DPI",
+        "58g",
+        "Wireless"
+      ],
+      "blurb": "A 58-gram wireless mouse with a 26K sensor.",
+      "image": "/products/p58-1.jpg"
+    },
+    {
+      "id": "p59",
+      "name": "Rift TKL Mechanical Keyboard",
+      "category": "gaming",
+      "brand": "rift",
+      "price": 6999,
+      "mrp": 9499,
+      "tags": [
+        "TKL",
+        "Hot-swap",
+        "Rapid trigger"
+      ],
+      "blurb": "A tournament-ready TKL board with rapid trigger switches.",
+      "image": "/products/p59-1.jpg"
+    },
+    {
+      "id": "p60",
+      "name": "Rift Ergo Gaming Chair",
+      "category": "gaming",
+      "brand": "rift",
+      "price": 14999,
+      "mrp": 21999,
+      "tags": [
+        "4D armrests",
+        "Lumbar support"
+      ],
+      "blurb": "A supportive chair with 4D armrests and adjustable lumbar.",
+      "image": "/products/p60-1.jpg"
+    }
+  ]
+}

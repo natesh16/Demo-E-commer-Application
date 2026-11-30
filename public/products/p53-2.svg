@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Lumen SPF 50 Sunscreen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(227 0.5 0.5)">
+      <stop offset="0" stop-color="#5e1032" />
+      <stop offset="0.55" stop-color="#b93f61" />
+      <stop offset="1" stop-color="#d05f71" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#fc99a7" stop-opacity="0.34" />
+      <stop offset="1" stop-color="#fc99a7" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <circle cx="515" cy="415" r="253" fill="#fc99a7" opacity="0.11" /><circle cx="143" cy="563" r="162" fill="#fb7185" opacity="0.13" /><circle cx="413" cy="636" r="137" fill="#fb7185" opacity="0.15" />
+  <rect width="800" height="1000" fill="url(#halo)" />
+
+  <g opacity="0.22" stroke="#ffffff" stroke-width="1">
+    <path d="M0 170H800" /><path d="M0 280H800" /><path d="M0 390H800" /><path d="M0 500H800" /><path d="M0 610H800" /><path d="M0 720H800" /><path d="M0 830H800" />
+  </g>
+
+  <circle cx="400" cy="470" r="226" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5" /><circle cx="400" cy="470" r="288" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5" /><circle cx="400" cy="470" r="350" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5" />
+
+  <g transform="translate(426 504) rotate(-14) scale(2.15) translate(-120 -120)"
+     fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <rect x="84" y="92" width="72" height="118" rx="20" />
+    <path d="M102 92V60h36v32" />
+    <path d="M112 34h16" />
+    <path d="M96 128h48M96 152h34" opacity=".45" />
+  
+  </g>
+
+  <g fill="none" stroke="#fc99a7" stroke-opacity="0.5" stroke-width="1.5">
+    <circle cx="426" cy="504" r="176" />
+    <path d="M236 504h-46M616 504h46" />
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#ffffff">
+    <text x="64" y="86" font-size="15" letter-spacing="6" opacity="0.62">SHOPVERSE</text>
+    <text x="736" y="86" font-size="15" letter-spacing="3" text-anchor="end" opacity="0.5">53 / 60</text>
+
+    <text x="64" y="862" font-size="15" letter-spacing="4" opacity="0.6">LUMEN · BEAUTY</text>
+    <text x="64" y="912" font-size="38" font-weight="600" letter-spacing="-0.5">Lumen SPF 50 Sunscr…</text>
+    <text x="64" y="948" font-size="15" letter-spacing="2" opacity="0.5">VIEW 02 · P53</text>
+
+    <rect x="64" y="970" width="120" height="4" rx="2" fill="#fc99a7" opacity="0.85" />
+  </g>
+</svg>
