@@ -401,7 +401,7 @@ export const seedUsers: User[] = [
   },
   {
     id: "u-admin",
-    name: "Shopverse Admin",
+    name: "EatWallet Admin",
     email: "admin@shopverse.dev",
     password: hashDemoPassword("admin123"),
     role: "admin",

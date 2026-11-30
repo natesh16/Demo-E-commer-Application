@@ -5,7 +5,7 @@ import { Skeleton } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
   title: "Sign in",
-  description: "Sign in to your Shopverse account.",
+  description: "Sign in to your EatWallet account.",
   robots: { index: false, follow: false },
 };
 

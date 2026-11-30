@@ -16,7 +16,7 @@ interface TourStep {
 
 const STEPS: TourStep[] = [
   {
-    title: "Welcome to Shopverse",
+    title: "Welcome to EatWallet",
     description:
       "A complete storefront that runs entirely in your browser. The cart, orders, admin edits and theme all survive a reload. This 30-second tour shows where things live.",
   },

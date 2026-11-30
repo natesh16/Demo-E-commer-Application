@@ -3,33 +3,33 @@ import "./globals.css";
 import { Providers } from "@/components/providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shopverse-demo.example.com"),
+  metadataBase: new URL("https://eatwallet-demo.example.com"),
   title: {
-    default: "Shopverse — Considered goods, delivered beautifully",
-    template: "%s · Shopverse",
+    default: "EatWallet — Considered goods, delivered beautifully",
+    template: "%s · EatWallet",
   },
   description:
-    "Shopverse is a premium frontend-only e-commerce demo: 60 products, a full cart and checkout, customer accounts and a working admin dashboard. Everything runs in your browser.",
+    "EatWallet is a premium frontend-only e-commerce demo: 60 products, a full cart and checkout, customer accounts and a working admin dashboard. Everything runs in your browser.",
   keywords: [
     "e-commerce demo",
     "Next.js storefront",
     "frontend portfolio",
     "Zustand",
     "React",
-    "Shopverse",
+    "EatWallet",
   ],
-  authors: [{ name: "Shopverse" }],
+  authors: [{ name: "EatWallet" }],
   openGraph: {
-    title: "Shopverse — Considered goods, delivered beautifully",
+    title: "EatWallet — Considered goods, delivered beautifully",
     description:
       "A fully interactive, frontend-only commerce demo with cart, checkout, accounts and admin.",
     type: "website",
-    siteName: "Shopverse",
+    siteName: "EatWallet",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shopverse — Considered goods, delivered beautifully",
+    title: "EatWallet — Considered goods, delivered beautifully",
     description:
       "A fully interactive, frontend-only commerce demo with cart, checkout, accounts and admin.",
   },

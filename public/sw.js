@@ -1,5 +1,5 @@
-/* Shopverse PWA shell — caches the app shell + local assets. No network data calls exist. */
-const CACHE = "shopverse-shell-v1";
+/* EatWallet PWA shell — caches the app shell + local assets. No network data calls exist. */
+const CACHE = "eatwallet-shell-v1";
 const SHELL = [
   "/",
   "/products",

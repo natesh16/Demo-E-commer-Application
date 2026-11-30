@@ -9,7 +9,7 @@ export default function OfflinePage() {
       <span className="text-4xl" aria-hidden>📡</span>
       <h1 className="text-xl font-semibold">You&apos;re offline</h1>
       <p className="max-w-sm text-sm text-muted-foreground">
-        Shopverse runs entirely in your browser, but this page hasn&apos;t been cached yet. Reconnect or return
+        EatWallet runs entirely in your browser, but this page hasn&apos;t been cached yet. Reconnect or return
         home — your cart and data are safe in local storage.
       </p>
       <Link href="/">

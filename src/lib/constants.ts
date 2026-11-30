@@ -3,7 +3,7 @@ import type { CurrencyCode, DeliveryMethod } from "@/data/types";
 /** Bump when seed data changes so persisted stores are migrated. */
 export const SEED_VERSION = 2;
 
-export const APP_NAME = "Shopverse";
+export const APP_NAME = "EatWallet";
 export const APP_TAGLINE = "Considered goods, delivered beautifully.";
 export const STORAGE_PREFIX = "shopverse:v1";
 
@@ -38,7 +38,7 @@ export const DELIVERY_METHODS: Record<
   pickup: {
     id: "pickup",
     label: "Store pickup",
-    description: "Collect from Shopverse Indiranagar",
+    description: "Collect from EatWallet Indiranagar",
     price: 0,
     eta: "Ready in 4 hours",
   },

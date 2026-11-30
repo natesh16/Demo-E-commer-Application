@@ -67,7 +67,7 @@ export function LoginView() {
       <div className="mx-auto grid max-w-4xl overflow-hidden rounded-2xl border border-border bg-surface lg:grid-cols-2">
         <div className="hidden flex-col justify-between border-r border-border bg-surface-2 p-8 text-foreground lg:flex">
           <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">Shopverse account</p>
+            <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">EatWallet account</p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight tracking-tight">
               Your bag, orders and wishlist — all in one place.
             </h2>
@@ -85,7 +85,7 @@ export function LoginView() {
 
         <div className="p-6 sm:p-8">
           <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">Welcome back</p>
-          <h1 className="mt-1 text-2xl font-semibold tracking-tight">Sign in to Shopverse</h1>
+          <h1 className="mt-1 text-2xl font-semibold tracking-tight">Sign in to EatWallet</h1>
           <p className="mt-1.5 text-sm text-muted-foreground">
             New here?{" "}
             <Link href={next ? `/register?next=${encodeURIComponent(next)}` : "/register"} className="font-semibold text-primary hover:underline">

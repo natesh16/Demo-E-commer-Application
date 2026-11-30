@@ -9,7 +9,7 @@ test("help center filters FAQs and opens chat", async ({ page }) => {
   await expect(page.getByText(/How long does delivery take/i)).toBeHidden();
 
   await page.getByRole("button", { name: /Start chat/i }).click();
-  await expect(page.getByRole("dialog", { name: /Shopverse support/i })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: /EatWallet support/i })).toBeVisible();
 });
 
 test("design system page renders tokens and overlays", async ({ page }) => {

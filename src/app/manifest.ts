@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Shopverse",
-    short_name: "Shopverse",
+    name: "EatWallet",
+    short_name: "EatWallet",
     description: "Considered goods, delivered beautifully. A frontend-only commerce demo.",
     start_url: "/",
     scope: "/",

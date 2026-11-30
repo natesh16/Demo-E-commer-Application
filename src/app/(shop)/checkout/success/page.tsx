@@ -5,7 +5,7 @@ import { Skeleton } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
   title: "Order confirmed",
-  description: "Your Shopverse demo order is confirmed.",
+  description: "Your EatWallet demo order is confirmed.",
   robots: { index: false, follow: false },
 };
 

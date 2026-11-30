@@ -220,7 +220,7 @@ export function AdminProducts() {
         csv(product.tags.join("|")),
       ]),
     ];
-    downloadCsv("shopverse-products.csv", rows);
+    downloadCsv("eatwallet-products.csv", rows);
     toast({ title: "CSV exported", description: `${filtered.length} products` });
   }
 

@@ -218,7 +218,7 @@ export function CommandPalette() {
   let runningIndex = -1;
 
   return (
-    <Modal open={open} onClose={close} title="Search Shopverse" description="Products, categories and pages — all local." size="lg">
+    <Modal open={open} onClose={close} title="Search EatWallet" description="Products, categories and pages — all local." size="lg">
       <div className="-mt-1">
         <div className="relative">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />

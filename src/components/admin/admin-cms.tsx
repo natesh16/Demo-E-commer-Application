@@ -38,7 +38,7 @@ export function AdminCms() {
   const [newPromoHref, setNewPromoHref] = useState("/products");
 
   function exportSubscribers() {
-    downloadCsv("shopverse-subscribers.csv", [
+    downloadCsv("eatwallet-subscribers.csv", [
       ["email"],
       ...subscribers.map((email: string) => [email]),
     ]);

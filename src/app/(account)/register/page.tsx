@@ -5,7 +5,7 @@ import { Skeleton } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
   title: "Create account",
-  description: "Create a free Shopverse account stored in your browser.",
+  description: "Create a free EatWallet account stored in your browser.",
   robots: { index: false, follow: false },
 };
 

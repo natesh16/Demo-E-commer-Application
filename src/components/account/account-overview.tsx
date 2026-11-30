@@ -46,7 +46,7 @@ export function AccountOverview() {
         <p className="mb-1 text-[11px] font-bold uppercase tracking-[0.18em] text-primary">Account</p>
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Welcome back, {user?.name.split(" ")[0]}</h1>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          Everything about your Shopverse activity lives here — orders, addresses and profile.
+          Everything about your EatWallet activity lives here — orders, addresses and profile.
         </p>
       </div>
 

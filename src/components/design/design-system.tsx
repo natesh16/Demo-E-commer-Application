@@ -101,7 +101,7 @@ export function DesignSystem() {
           </span>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Design system</h1>
           <p className="mt-3 text-sm leading-6 text-muted-foreground sm:text-base">
-            The tokens and components behind Shopverse. Everything is built on CSS custom properties,
+            The tokens and components behind EatWallet. Everything is built on CSS custom properties,
             so light and dark themes share one component set.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-1.5">

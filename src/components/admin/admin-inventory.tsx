@@ -55,7 +55,7 @@ export function AdminInventory() {
         row.product.categoryId,
       ]),
     ];
-    downloadCsv("shopverse-inventory.csv", data);
+    downloadCsv("eatwallet-inventory.csv", data);
   }
 
   function exportLogs() {
@@ -63,7 +63,7 @@ export function AdminInventory() {
       ["at", "product", "variant", "delta", "reason", "by"],
       ...logs.map((log) => [log.at, `"${log.productName.replace(/"/g, '""')}"`, log.variantName, String(log.delta), `"${log.reason.replace(/"/g, '""')}"`, log.by]),
     ];
-    downloadCsv("shopverse-inventory-log.csv", data);
+    downloadCsv("eatwallet-inventory-log.csv", data);
   }
 
   return (

@@ -44,11 +44,11 @@ export function AdminSettings() {
           </div>
           <div>
             <Label>Support email</Label>
-            <div className="flex h-11 items-center rounded-xl border border-border bg-surface-2 px-3.5 text-sm text-muted-foreground">support@shopverse.dev</div>
+            <div className="flex h-11 items-center rounded-xl border border-border bg-surface-2 px-3.5 text-sm text-muted-foreground">support@eatwallet.dev</div>
           </div>
           <div>
             <Label>Address</Label>
-            <div className="flex h-11 items-center rounded-xl border border-border bg-surface-2 px-3.5 text-sm text-muted-foreground">Shopverse Indiranagar, Bengaluru 560038</div>
+            <div className="flex h-11 items-center rounded-xl border border-border bg-surface-2 px-3.5 text-sm text-muted-foreground">EatWallet Indiranagar, Bengaluru 560038</div>
           </div>
           <div>
             <Label>GSTIN (demo)</Label>
@@ -143,7 +143,7 @@ export function AdminSettings() {
         onClose={() => setClearOpen(false)}
         onConfirm={() => resetDemoData()}
         title="Clear local data?"
-        description="Removes all Shopverse keys from localStorage and sessionStorage, then reloads. Identical to resetting the demo."
+        description="Removes all EatWallet keys from localStorage and sessionStorage, then reloads. Identical to resetting the demo."
         confirmLabel="Clear & reload"
       />
     </div>

@@ -808,7 +808,7 @@ function ShippingTab() {
     <div className="prose-shop max-w-3xl">
       <p>
         Standard delivery is free on orders over ₹499 and arrives in 4–6 business days. Express
-        delivery arrives in 1–2 business days for ₹99. Store pickup from Shopverse Indiranagar is
+        delivery arrives in 1–2 business days for ₹99. Store pickup from EatWallet Indiranagar is
         ready in about four hours.
       </p>
       <p>

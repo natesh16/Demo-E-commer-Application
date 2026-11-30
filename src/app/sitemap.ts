@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { seedProducts, seedCategories } from "@/data/seed";
 
-const BASE = "https://shopverse-demo.example.com";
+const BASE = "https://eatwallet-demo.example.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [

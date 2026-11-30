@@ -102,8 +102,8 @@ export function HelpCenter() {
 
   async function copyEmail() {
     try {
-      await navigator.clipboard.writeText("support@shopverse.dev");
-      toast({ title: "Email copied", description: "support@shopverse.dev", variant: "success" });
+      await navigator.clipboard.writeText("support@eatwallet.dev");
+      toast({ title: "Email copied", description: "support@eatwallet.dev", variant: "success" });
     } catch {
       toast({ title: "Copy failed", description: "Select the address and copy it manually.", variant: "error" });
     }
@@ -250,7 +250,7 @@ export function HelpCenter() {
               <Copy className="h-4 w-4" aria-hidden />
               Copy support email
             </Button>
-            <p className="mt-2 text-center text-[11px] text-muted-foreground">support@shopverse.dev</p>
+            <p className="mt-2 text-center text-[11px] text-muted-foreground">support@eatwallet.dev</p>
           </Card>
 
           <Card className="p-5">

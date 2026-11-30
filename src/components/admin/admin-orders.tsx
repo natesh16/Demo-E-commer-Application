@@ -74,7 +74,7 @@ export function AdminOrders() {
         item.createdAt,
       ]),
     ];
-    downloadCsv("shopverse-orders.csv", rows);
+    downloadCsv("eatwallet-orders.csv", rows);
   }
 
   if (order) {

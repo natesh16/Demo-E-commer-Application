@@ -56,7 +56,7 @@ export function InvoiceView({ id }: { id: string }) {
           <div>
             <h1 className="text-2xl font-semibold tracking-tight text-gradient">{APP_NAME}</h1>
             <p className="mt-1 text-xs text-muted-foreground">Considered goods, delivered beautifully</p>
-            <p className="mt-1 text-xs text-muted-foreground">Shopverse Indiranagar · Bengaluru, Karnataka 560038 · GSTIN 29AAAAA0000A1Z5</p>
+            <p className="mt-1 text-xs text-muted-foreground">EatWallet Indiranagar · Bengaluru, Karnataka 560038 · GSTIN 29AAAAA0000A1Z5</p>
           </div>
           <div className="text-right">
             <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Invoice</p>

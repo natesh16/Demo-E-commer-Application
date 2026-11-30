@@ -59,7 +59,7 @@ export function RegisterView() {
   return (
     <div className="container-page py-12 lg:py-16">
       <div className="mx-auto max-w-md rounded-2xl border border-border bg-surface p-6 sm:p-8">
-        <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">Join Shopverse</p>
+        <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">Join EatWallet</p>
         <h1 className="mt-1.5 text-2xl font-semibold tracking-tight">Create your account</h1>
         <p className="mt-1.5 text-sm text-muted-foreground">
           Free, instant, and everything stays in this browser. Already have an account?{" "}

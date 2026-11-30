@@ -116,7 +116,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Shopverse. Portfolio demo — not a real shop.</p>
+          <p>© {new Date().getFullYear()} EatWallet. Portfolio demo — not a real shop.</p>
           <p className="max-w-md">{CURRENCY_NOTE} Prices shown in your selected display currency.</p>
         </div>
 

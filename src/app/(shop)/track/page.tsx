@@ -6,7 +6,7 @@ import { Skeleton } from "@/components/ui/primitives";
 export const metadata: Metadata = {
   title: "Track your order",
   description:
-    "Look up a Shopverse order with your order number and email. See the live status timeline, items, delivery address and totals — no account needed.",
+    "Look up an EatWallet order with your order number and email. See the live status timeline, items, delivery address and totals — no account needed.",
 };
 
 function TrackFallback() {

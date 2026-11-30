@@ -5,7 +5,7 @@ import { Skeleton } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
   title: "Search",
-  description: "Search the Shopverse catalogue by product, brand, category or tag.",
+  description: "Search the EatWallet catalogue by product, brand, category or tag.",
   robots: { index: false, follow: true },
 };
 

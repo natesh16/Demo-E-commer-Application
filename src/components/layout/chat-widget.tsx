@@ -21,7 +21,7 @@ function greeting(): ChatMessage {
   return {
     id: "greeting",
     role: "bot",
-    text: "Hi! I'm the Shopverse demo assistant. Ask about delivery, returns, coupons, or paste an order number like SV-2026-1001.",
+    text: "Hi! I'm the EatWallet demo assistant. Ask about delivery, returns, coupons, or paste an order number like SV-2026-1001.",
     at: new Date().toISOString(),
   };
 }
@@ -75,7 +75,7 @@ export function ChatWidget() {
       ).toLocaleString("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 })}. You can see the full timeline in Account → Orders.`;
     }
     if (lower.includes("human") || lower.includes("agent") || lower.includes("call")) {
-      return "This is a scripted demo, so there is no live agent. In a real build this would hand off to support@shopverse.dev with the transcript attached.";
+      return "This is a scripted demo, so there is no live agent. In a real build this would hand off to support@eatwallet.dev with the transcript attached.";
     }
     if (lower.includes("track") || lower.includes("status") || lower.includes("where is")) {
       const latest = [...orders].sort(
@@ -127,7 +127,7 @@ export function ChatWidget() {
         <MessageCircle className="h-5 w-5" aria-hidden />
       </button>
 
-      <Drawer open={open} onClose={() => setOpen(false)} title="Shopverse support" side="right">
+      <Drawer open={open} onClose={() => setOpen(false)} title="EatWallet support" side="right">
         <div className="flex h-full flex-col">
           <div className="mb-3 flex items-center gap-2 rounded-xl bg-primary/8 px-3 py-2 text-[11px] text-primary">
             <Sparkles className="h-3.5 w-3.5" aria-hidden />

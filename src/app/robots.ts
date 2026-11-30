@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin", "/account", "/checkout", "/cart", "/wishlist", "/api"],
       },
     ],
-    sitemap: "https://shopverse-demo.example.com/sitemap.xml",
+    sitemap: "https://eatwallet-demo.example.com/sitemap.xml",
   };
 }
